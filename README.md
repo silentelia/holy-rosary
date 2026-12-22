@@ -127,6 +127,8 @@ If you use this app, please pray for me. And thank you to everyone who does.
 sudo apt install ./rosary-app_3.51_all.deb
 ```
 
+It is also on the Snap Store: `sudo snap install rosary-app` — https://snapcraft.io/rosary-app
+
 Installing a newer `.deb` upgrades the old version in place. To remove it:
 
 ```sh
@@ -134,6 +136,8 @@ sudo apt remove rosary-app
 ```
 
 تثبيت نسخة أحدث يستبدل القديمة في مكانها. وللإزالة استخدم الأمر أعلاه.
+
+وهو متاح أيضًا على Snap Store: `sudo snap install rosary-app` — https://snapcraft.io/rosary-app
 
 ## Run from source — التشغيل من المصدر
 
