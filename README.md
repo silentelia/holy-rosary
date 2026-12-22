@@ -12,6 +12,12 @@ A desktop app for the Holy Rosary and the Divine Mercy Chaplet on Linux, in Arab
 I made this app because I found that there is no rosary app for Linux. There are good ones for
 phones, but on a Linux desktop there was nothing I could use, so I built this one.
 
+### Screenshots
+
+![The home screen of the Holy Rosary app in English](screenshots/home-english.png)
+
+The home screen: the mysteries of the day, and the Rosary or the Divine Mercy Chaplet one click away.
+
 ### Who wrote it
 
 I did not write the code myself. I built this app with the help of an AI agent called **Instinct**,
@@ -65,6 +71,12 @@ If you use this app, please pray for me. And thank you to everyone who does.
 
 عملت هذا التطبيق لأنني اكتشفت أنه لا يوجد تطبيق للمسبحة الوردية على لينكس. توجد تطبيقات جيدة
 للهواتف، لكن على سطح مكتب لينكس لم أجد شيئًا أستطيع استخدامه، فعملت هذا التطبيق.
+
+### صور من البرنامج
+
+![الشاشة الرئيسية لتطبيق المسبحة الوردية بالعربية](screenshots/home-arabic.png)
+
+الشاشة الرئيسية: أسرار اليوم، ومنها تبدأ المسبحة الوردية أو مسبحة الرحمة الإلهية.
 
 ### من كتبه
 
