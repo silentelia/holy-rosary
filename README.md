@@ -163,4 +163,10 @@ covered by the code licence. See [CREDITS.md](CREDITS.md) and [docs/copyright](d
 
 ## Developer — المطوّر
 
-Silent Elia — neocairoan@gmail.com
+Silent Elia
+
+For questions, corrections, or anything about the app, open an issue in this repository:
+https://github.com/silentelia/holy-rosary/issues
+
+للأسئلة أو التصحيحات أو أي أمر يخص التطبيق، افتح مسألة (issue) في هذا المستودع:
+https://github.com/silentelia/holy-rosary/issues
