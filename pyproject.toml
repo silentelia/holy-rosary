@@ -1,0 +1,10 @@
+[project]
+name = "rosary-app"
+version = "3.51.0"
+description = "Holy Rosary desktop app (Arabic / English)"
+requires-python = ">=3.10"
+dependencies = ["PySide6-Essentials>=6.6"]
+[project.scripts]
+rosary-app = "rosary_app.main:main"
+[tool.setuptools.package-data]
+rosary_app = ["i18n.json"]

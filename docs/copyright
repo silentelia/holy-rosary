@@ -1,0 +1,34 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: rosary-app
+Source: https://github.com/ (repository not published yet)
+
+Files: *
+Copyright: 2026 Silent Elia <neocairoan@gmail.com>
+License: GPL-3+
+ This program is free software: you can redistribute it and/or modify it under
+ the terms of the GNU General Public License as published by the Free Software
+ Foundation, either version 3 of the License, or (at your option) any later
+ version.
+ .
+ This program is distributed in the hope that it will be useful, but WITHOUT ANY
+ WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A
+ PARTICULAR PURPOSE. See the GNU General Public License for more details.
+ .
+ On Debian systems the full text of the GNU General Public License version 3 is
+ in /usr/share/common-licenses/GPL-3.
+
+Files: rosary_app/*.jpg
+Copyright: public domain paintings, reproduced from photographs whose rights
+ holders released them for reuse
+License: public-domain
+ The paintings are in the public domain (their authors died more than 70 years
+ ago). The photographic reproductions were released by their rights holders for
+ reuse without restriction. See README.md for the painting, artist, date and
+ collection of each one.
+Comment: These images are NOT covered by the GPL-3+ above.
+
+Files: rosary_app/mary.png rosary_app/mercy.png
+Copyright: Silent Elia
+License: free-use
+ The two background pictures are free to use, like the paintings above. They are
+ not part of the GPL-3+ grant on the code.

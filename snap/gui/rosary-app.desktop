@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Holy Rosary
+Name[ar]=المسبحة الوردية
+Exec=rosary-app
+Icon=${SNAP}/meta/gui/rosary-app.png
+Categories=Utility;
+Terminal=false

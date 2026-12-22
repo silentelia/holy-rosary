@@ -1,0 +1,43 @@
+name: rosary-app          # must be unique in the Snap Store; change if `snapcraft register` says it is taken
+base: core24
+version: '3.51'
+summary: Holy Rosary prayer companion (Arabic / English)
+description: |
+  Step-by-step Holy Rosary and Divine Mercy Chaplet with the day's mysteries,
+  a bead progress view and an Arabic / English switch. More languages can be
+  added in i18n.json.
+grade: stable
+confinement: strict
+icon: snap/gui/rosary-app.png
+
+apps:
+  rosary-app:
+    command: bin/rosary-app
+    extensions: [gnome]
+    plugs: [desktop, desktop-legacy, wayland, x11, opengl]
+    desktop: usr/share/applications/rosary-app.desktop
+
+parts:
+  rosary:
+    plugin: python
+    source: .
+    python-requirements: [requirements.txt]
+    stage-packages:
+      - libxcb-cursor0
+      - libxcb-icccm4
+      - libxcb-image0
+      - libxcb-keysyms1
+      - libxcb-render-util0
+      - libxcb-shape0
+      - libxcb-xkb1
+      - libxkbcommon-x11-0
+      - libfontconfig1
+      - libegl1
+      - libgl1
+      - fonts-noto-core
+      - fonts-noto-ui-core
+      - fonts-noto-kufi-arabic
+    override-build: |
+      craftctl default
+      mkdir -p $CRAFT_PART_INSTALL/usr/share/applications
+      cp $CRAFT_PART_BUILD/snap/gui/rosary-app.desktop $CRAFT_PART_INSTALL/usr/share/applications/

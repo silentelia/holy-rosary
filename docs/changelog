@@ -1,0 +1,38 @@
+rosary-app (3.51) unstable; urgency=medium
+
+  * Reverted the 3.50 change that reordered the numbers inside verse ranges.
+    That change made the range read backwards for an Arabic reader on every
+    mystery page; the verse text and its citation are now drawn exactly as
+    stored, with nothing inserted around them. Checked on all 17 pages that
+    carry a verse range, in the running app.
+  * The "Prayer for the Pope's Intentions" page is empty under its heading
+    again, in both languages.
+  * CREDITS.md and docs/copyright: the two background pictures (Mary and the
+    Divine Mercy image) are free to use, like the paintings; the "ask before
+    reusing" note is gone.
+
+ -- Silent Elia <neocairoan@gmail.com>  Tue, 22 Dec 2026 04:00:00 +0200
+
+rosary-app (3.50) unstable; urgency=medium
+
+  * Final clean-up release before the source is published.
+  * Arabic: every mystery page that cites a verse range now shows the range in
+    the right order (bidi was drawing "26-27" as "27-26" on 14 pages).
+  * Switching language in the middle of a prayer keeps the same prayer instead
+    of moving one step back (all 64 steps of the Arabic Divine Mercy chaplet
+    were affected) and "continue where I stopped" keeps the saved place across
+    a language switch.
+  * Long prayers shrink to fit instead of being cut off at small window sizes;
+    the smallest usable window is now 700x640.
+  * Finishing a prayer, or starting a new one, clears the saved place, so an old
+    "continue where I stopped" no longer comes back.
+  * Home screen: mystery names no longer wrap to two lines, and the four
+    mystery tabs keep the same height when one of them is marked "Today".
+  * "Previous" is disabled on the first step.
+  * The Pope's intentions step explains what to pray instead of showing an
+    empty page.
+  * Packaging: GPL-3 licence text, copyright and changelog files, readable file
+    permissions, the mystery tabs' desktop entry translated.
+  * A real test suite (tests/test_app.py) replaces the old one-off scripts.
+
+ -- Silent Elia <neocairoan@gmail.com>  Tue, 22 Dec 2026 04:00:00 +0200
